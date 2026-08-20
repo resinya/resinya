@@ -4,7 +4,7 @@
 
 ### 🚀 前端开发者 ｜ AI 全栈探索者 ｜ Agent 开发学习中
 
-🎓 赣南医科大学｜即将大三  
+🎓 赣南医科大学
 💻 专注 Web 前端开发与 AI 应用落地  
 🧠 正在深入学习 AI Agent / LLM / 全栈开发
 
@@ -28,22 +28,8 @@
 
 ```txt
 AI 全栈开发
-Agent 工作流
-RAG 应用
-LLM 应用集成
 前端工程化
 ```
-
----
-
-# 📚 正在学习
-
-- LangChain
-- OpenAI API
-- AI Agent Framework
-- Next.js 全栈开发
-- NestJS
-- Docker 部署
 
 ---
 
